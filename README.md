@@ -9,9 +9,9 @@ I'm a Backend Engineer based in **Lagos, Nigeria**, specializing in building and
 | AI & Data | Backend & APIs | Databases & Cache | DevOps & Cloud |
 | :--- | :--- | :--- | :--- |
 | Python | Node.js | PostgreSQL | Docker |
-| LangChain | TypeScript | MongoDB | AWS |
-| OpenAI API | FastAPI | Redis | CI/CD |
-| TensorFlow | Express.js | Mongoose | Git |
+| LangChain | TypeScript | MongoDB | Git |
+| OpenAI API | FastAPI | Redis | |
+| | Express.js | Mongoose | |
 
 ---
 
