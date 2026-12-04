@@ -1,46 +1,29 @@
-# Hi, I'm Ajibose Ibrahim Oyebami 👋
+# Ibrahim Ajibose
 
-I'm a Backend Engineer based in **Lagos, Nigeria**, specializing in building and deploying **AI-powered applications.** I am proficient in **Python** and **Node.js**, with hands-on experience in **LLMs (LangChain, OpenAI)**, **high-performance caching (Redis)**, and building production-grade backend systems.
+Backend engineer in Lagos, moving into AI engineering. I write Python, Go and Node.js. The habit I try to keep: find out how a system actually behaves before I build on top of it.
 
----
+Currently a Backend AI Engineering intern (training) at FlyRank and a fellow on the AI Engineering track at Learn2Earn NG (Talent Nation).
 
-### 🔧 Core AI & Backend Stack
+## What I'm building
 
-| AI & Data | Backend & APIs | Databases & Cache | DevOps & Cloud |
-| :--- | :--- | :--- | :--- |
-| Python | Go | PostgreSQL | Docker |
-| LangChain | Node.js | MongoDB | Git |
-| OpenAI API | TypeScript | Redis | |
-| | Express.js | Mongoose | |
-| | FastAPI | | |
+**[Vulpes](https://github.com/Ajibose/flyrank-capstone-vulpes)** · Python · FlyRank capstone  
+Matches articles to images by meaning, and refuses with a reason when nothing fits. Before writing the backend, I ran 7 experiments on Gemini's vision and embedding models and wrote down a prediction before each run. Two results changed the design: asking for JSON in the prompt gave 0 of 18 parseable replies, while schema-enforced output with Pydantic gave 18 of 18; and the model reported 0.95+ confidence on nearly every image, including a dark night photo. So Vulpes doesn't trust that number. Unclear images go to a person.
 
----
+**[Relay](https://github.com/Ajibose/Relay)** · Go  
+A webhook tunnel: it gives a local server a public URL and records every request that comes through. All traffic runs over one TCP connection, multiplexed with a small length-prefixed frame protocol. HTTP is parsed byte by byte on `net.Conn`, without `net/http`. The repo has a debugging journal: each bug, the wrong assumption behind it, and how I found it.
 
-### 🚀 My Key AI Projects & Professional Experience
+## Other work
 
-*(Note: My professional work and some personal projects are private. I've created public case studies for them below, which I have pinned to my profile.)*
+| Project | My part | Stack |
+|---|---|---|
+| [Thera](https://github.com/Aden1ke/Thera) · winner, Deep Funding AI for Peace Hackathon (May 2025) | Team project. I built the backend: auth, journals, emotion logging, and a chat that pulls context from the user's own journal entries (RAG). | Node.js, Express, MongoDB, LangChain, OpenAI |
+| [DomaiNudge](https://domainudge.com) · co-founder | The REST API behind an AI domain-name generator: OpenAI suggests names, the API checks availability across TLDs, and Redis caches repeat lookups. Launched on Product Hunt. | Node.js, Express, OpenAI, Redis |
+| [TodoList API](https://github.com/Ajibose/TodoList) · FlyRank | A FastAPI service built in stages: SQLite, then PostgreSQL in Docker Compose, then Supabase JWT auth. | Python, FastAPI, PostgreSQL, Docker |
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **DomainNudge (Case Study)**| An AI name generator with a high-performance **Redis cache**. | `Node.js`, `Express`, `OpenAI`, `Redis` |
-| **[Thera](https://github.com/Aden1ke/Thera)** (Team project) | An AI companion app built with Aden1ke. **I built the backend:** auth, chat with RAG over the user's journal entries, journals, and emotion logging. | `Node.js`, `Express`, `MongoDB`, `LangChain`, `OpenAI` |
-| **Catalyze (VynixLabs)** | **(Pro) Engineered the FinTech crypto-fiat conversion engine.** | `Node.js`, `TypeScript`, `fastify`, `Monnify` |
-| **OpenTask (VynixLabs)** | **(Pro) Built tRPC APIs for a decentralized Starknet platform.** | `TypeScript`, `tRPC`, `Starknet` |
+## Tools
 
----
+Python · Go · TypeScript/Node.js · FastAPI · Express · PostgreSQL · Redis · SQLite · Docker · Git · Gemini and OpenAI APIs · Pydantic
 
-### 📫 How to reach me:
+## Contact
 
-* **LinkedIn:** [https://www.linkedin.com/in/ibrahim-ajibose/](https://www.linkedin.com/in/ibrahim-ajibose/)
-* **Email:** [ajiboseibrahim12@gmail.com](ajiboseibrahim12@gmail.com)
-
-## 🕰️ My GitHub History
-
-<a href="https://github.com/Ajibose/github-readme-stats">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ajibose&show_icons=true&theme=radical" />
-</a>
-<a href="https://github.com/Ajibose/github-readme-stats">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ajibose&layout=compact&hide_progress=false&theme=radical" />
-</a>
-
-![Snake animation](https://raw.githubusercontent.com/Ajibose/Ajibose/output/github-contribution-grid-snake.svg)
+[LinkedIn](https://www.linkedin.com/in/ibrahim-ajibose/) · [ajiboseibrahim12@gmail.com](mailto:ajiboseibrahim12@gmail.com)
